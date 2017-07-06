@@ -21,8 +21,8 @@ If the `DatabaseAccess` class shows error try adding a line to the gradle(:app)
 
 ![This is the first view](http://i.imgur.com/VyizwrF.png)
 
-![Second](http://imgur.com/aIUjFRm)
+![Second](http://i.imgur.com/hZqyvyW.png)
 
-![last one](http://imgur.com/VyizwrF)
+![last one](http://i.imgur.com/aIUjFRm.png)
 
 all are basically lists from [this](https://github.com/mehedi-shafi/DatabaseImport/blob/master/countries.sqlite) database
