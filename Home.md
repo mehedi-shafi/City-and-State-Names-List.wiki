@@ -1,6 +1,6 @@
 # Welcome to the DatabaseImport wiki!
 
-### This is a project I made to teach myself importing external database to android app via android studio. Turned out to be an handy app for the kids. Although it looks very poor and nothing special. xD
+### This is a project I made to teach myself importing external database to android app via android studio from this [TUTORIAL](http://www.javahelps.com/2015/04/import-and-use-external-database-in.html?m=1). Turned out to be an handy app for the kids. Although it looks very poor and nothing special. xD
 
 **No need to give any instructions for importing as of I think. still Look [HERE](http://faqdroid.com/import-projects-in-android-studio/) if you want.**
 
