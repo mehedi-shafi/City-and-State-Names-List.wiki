@@ -8,7 +8,8 @@
 ***
 
 If the `DatabaseAccess` class shows error try adding a line to the gradle(:app)
-`compile 'com.readystatesoftware.sqliteasset:sqliteassethelper:2.0.1'`
+
+> `compile 'com.readystatesoftware.sqliteasset:sqliteassethelper:2.0.1'`
 
 ### A few information about the build
 
