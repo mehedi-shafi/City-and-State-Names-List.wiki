@@ -19,7 +19,7 @@ If the `DatabaseAccess` class shows error try adding a line to the gradle(:app)
 
 ### Screenshots
 
-![This is the first view]([img]http://i.imgur.com/VyizwrF.png[/img])
+![This is the first view](http://i.imgur.com/VyizwrF.png)
 
 ![Second](http://imgur.com/aIUjFRm)
 
